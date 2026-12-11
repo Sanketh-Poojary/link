@@ -19,7 +19,7 @@ import {
   BarChart2
 } from 'lucide-react';
 
-const CREDENTIALS = { username: 'pratheek', password: 'adminpratheek' };
+const CREDENTIALS = { username: 'sanketh', password: 'sanketh' };
 
 export default function AdminDashboard() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
