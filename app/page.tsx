@@ -113,7 +113,7 @@ export default function AdminDashboard() {
   }, [links]);
 
   const copyToClipboard = (slug: string) => {
-    const fullUrl = `link.pratheek.app/${slug}`;
+    const fullUrl = `link.sanketh.tech/${slug}`;
     navigator.clipboard.writeText(fullUrl);
     setCopiedSlug(slug);
     setTimeout(() => setCopiedSlug(null), 2000);
@@ -186,7 +186,7 @@ export default function AdminDashboard() {
           <div className="brand-icon">
             <Link2 size={18} />
           </div>
-          <span className="brand-title">link.pratheek.app</span>
+          <span className="brand-title">link.sanketh.tech</span>
           <span className="brand-badge">Dashboard</span>
         </div>
 
@@ -331,7 +331,7 @@ export default function AdminDashboard() {
               <div className="form-group">
                 <label className="form-label">Custom Slug</label>
                 <div className="slug-input-wrapper">
-                  <span className="slug-prefix">link.pratheek.app/</span>
+                  <span className="slug-prefix">link.sanketh.tech/</span>
                   <input
                     required
                     type="text"
